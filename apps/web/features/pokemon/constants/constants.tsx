@@ -1,0 +1,26 @@
+export const POKEDEX_TITLE = 'Pokédex';
+export const NO_POKEMON_FOUND_MESSAGE = 'No Pokémon found';
+export const LOADING_POKEMON_DETAILS_MESSAGE = 'Loading Pokémon details...';
+export const BACK_TO_POKEMON_LIST_MESSAGE = 'Back to Pokémon list';
+export const NAME_SORT_LABEL = 'Name';
+export const NUMBER_SORT_LABEL = 'Number';
+export const SORT_BY_LABEL = 'Sort by :';
+export const ABOUT_SECTION_TITLE = 'About';
+export const BASE_STATS_SECTION_TITLE = 'Base Stats';
+export const WEIGHT_LABEL = 'Weight';
+export const HEIGHT_LABEL = 'Height';
+export const MOVES_LABEL = 'Moves';
+export const FAILED_TO_LOAD_POKEMON_MESSAGE = 'Failed to load Pokémon';
+export const NO_DESCRIPTION_AVAILABLE_MESSAGE = 'No description available';
+
+export const POKEMON_APP_TITLE = 'Pokémon App';
+export const LOGIN_FORM_TITLE = 'Login';
+export const USERNAME_LABEL = 'Username';
+export const PASSWORD_LABEL = 'Password';
+export const ENTER_USERNAME_PLACEHOLDER = 'Enter username';
+export const ENTER_PASSWORD_PLACEHOLDER = 'Enter password';
+export const LOGGING_IN_MESSAGE = 'Logging in...';
+export const LOGIN_BUTTON_TEXT = 'Login';
+export const DEFAULT_CREDENTIALS = 'Default credentials: admin / admin';
+export const CHECKING_AUTHENTICATION_MESSAGE = 'Checking authentication...';
+export const LOADING_MESSAGE = 'Loading...';

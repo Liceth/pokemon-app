@@ -1,0 +1,12 @@
+/**
+ * Font imports for the design system
+ * 
+ * For Next.js apps, use next/font/google instead:
+ * import { Poppins } from 'next/font/google';
+ * 
+ * For other frameworks, you can use this CSS import or add to your HTML:
+ * <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
